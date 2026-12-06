@@ -1,4 +1,4 @@
-name: Kazi Mbili kwa Pamoja
+name: Git hub action demo
 on: push
 jobs:
   action-demo:
