@@ -1,15 +1,11 @@
 name: Kazi Mbili kwa Pamoja
 on: push
-
 jobs:
-  kazi-ya-kwanza:
+  action-demo:
     runs-on: ubuntu-latest
     steps:
-      - name: Ujumbe wa kwanza kuonewa
-        run: echo "Mimi ni Job ya kwanza kwenye mashine yangu"
-
-  kazi-ya-pili:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Ujumbe wa pili
-        run: echo "Mimi ni Job ya pili kwenye mashine nyingine"
+      - name: checkout the code
+        uses: actions/checkout@4
+      - name: print the file contained
+        run: ls
+  
