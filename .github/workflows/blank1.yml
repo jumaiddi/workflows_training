@@ -1,0 +1,15 @@
+name: Kazi Mbili kwa Pamoja
+on: workflow_dispatch
+
+jobs:
+  kazi-ya-kwanza:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ujumbe wa kwanza
+        run: echo "Mimi ni Job ya kwanza kwenye mashine yangu"
+
+  kazi-ya-pili:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ujumbe wa pili
+        run: echo "Mimi ni Job ya pili kwenye mashine nyingine"
