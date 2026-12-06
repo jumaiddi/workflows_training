@@ -5,7 +5,7 @@ jobs:
   kazi-ya-kwanza:
     runs-on: ubuntu-latest
     steps:
-      - name: Ujumbe wa kwanza
+      - name: Ujumbe wa kwanza kuonewa
         run: echo "Mimi ni Job ya kwanza kwenye mashine yangu"
 
   kazi-ya-pili:
