@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: checkout the code
-        uses: actions/checkout@4
+        uses: actions/checkout@v4
       - name: print the file contained
         run: ls
   
